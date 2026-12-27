@@ -1,0 +1,17 @@
+{
+  "name": "inventory-api",
+  "version": "1.0.0",
+  "description": "Simple Inventory API for CSC418 Final Lab Exam",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "prom-client": "^15.1.3"
+  }
+}
